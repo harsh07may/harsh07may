@@ -1,10 +1,10 @@
 <h1 align="center">Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32"></h1>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/harsh07may">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3DDC97&center=true&vCenter=true&width=500&lines=I'm+Harsh+%F0%9F%98%BC;SDE+or+something.;I+break+things+to+learn+how+they+work;Currently+grinding+LeetCode+%F0%9F%A7%A0" alt="Typing SVG" />
   </a>
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://harsh07may.vercel.app"><img src="https://img.shields.io/badge/Portfolio-3DDC97?style=for-the-badge&logo=vercel&logoColor=black" /></a>
@@ -22,7 +22,7 @@
 ### 📊 Stats & grind
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harsh07may&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=harsh07may&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" /> -->
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh07may&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
