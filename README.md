@@ -36,6 +36,7 @@
 
 - 🔭 Building [lexia-v2](https://github.com/harsh07may/lexia-v2) & [yeet-code](https://github.com/harsh07may/yeet-code) — an unserious code judge
 - 🐳 If it runs, I've probably tried to [dockerize it](https://github.com/harsh07may/Docker-Everything)
+- 🎮 Try out my free game with your friends [Runes](https://runes.harsh07may.workers.dev/)
 - 😼 The cat in my avatar is the real senior engineer here
 
 <p align="center">
