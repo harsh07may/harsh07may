@@ -26,11 +26,11 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh07may&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://leetcode.com/u/harsh07may/">
     <img src="https://leetcard.jacoblin.cool/harsh07may?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
   </a>
-</p>
+</p> -->
 
 ### 🐱 Fun facts
 
